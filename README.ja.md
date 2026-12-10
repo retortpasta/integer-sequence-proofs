@@ -2,7 +2,9 @@
 
 **[全40件の個別リポジトリ・PDF・検算結果を開く](REPOSITORIES.md)** ・ [A073348 増補版の日本語解説](https://github.com/retortpasta/oeis-a073348/blob/main/README.ja.md)
 
-2026年12月11日、40件を独立した公開リポジトリに分けた。各リポジトリに論文、LaTeX原稿、検算コード、GitHub Actionsを収録。単独版PDFは合計100ページ。下表の番号から各リポジトリに移動できる。表のページ番号は原版の2巻に対応する。
+2026年12月11日、40件を独立した公開リポジトリに分けた。各リポジトリに論文、LaTeX原稿、検算コード、GitHub Actionsを収録。単独版PDFは合計115ページ。下表の番号から各リポジトリに移動できる。表のページ番号は原版の2巻に対応する。
+
+**[第18章の増補版](https://github.com/retortpasta/oeis-a189814/blob/main/README.ja.md)** では、縦横ともに格子点が増える場合に直角三角形の個数がどう変わるかを調べた。正方形の第2項を閉形式で求め、各辺100,001点まで計算した。[補遺](https://github.com/retortpasta/oeis-a189814/blob/main/paper/criterion.pdf)は特定の長方形での個数の誤差評価とリーマン予想の同値性を論じる。リーマン予想自体の証明は含まない。
 
 **[第11章の増補版](https://github.com/retortpasta/oeis-a073348/blob/main/paper/main.pdf)** では平均の漸近展開、高次モーメント、大きな値の個数を扱い、10億項を2通りの方法で再計算した。中央値は4、平均は126.187148591。わずか8,867項が総和の53%以上を占めた。
 

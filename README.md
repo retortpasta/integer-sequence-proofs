@@ -2,7 +2,9 @@
 
 **[Open the 40 standalone repositories](REPOSITORIES.md)** · [日本語の一覧](README.ja.md) · [Expanded A073348 paper](https://github.com/retortpasta/oeis-a073348/blob/main/paper/main.pdf)
 
-Each question now has a public repository with an independent paper, source, verifier and test workflow. The standalone PDFs total 100 pages. This collection retains the original versions of both volumes. On 11 December 2026, [A073348](https://github.com/retortpasta/oeis-a073348) was expanded to include higher moments, rare-event counts and two independent enumerations through one billion. The 40 notes below link to their standalone editions.
+Each question now has a public repository with an independent paper, source, verifier and test workflow. The standalone PDFs total 115 pages. This collection retains the original versions of both volumes. On 11 December 2026, [A073348](https://github.com/retortpasta/oeis-a073348) was expanded to include higher moments, rare-event counts and two independent enumerations through one billion. The 40 notes below link to their standalone editions.
+
+**[Expanded Note 18](https://github.com/retortpasta/oeis-a189814)** now gives the growth of right-triangle counts as both sides vary, a closed second constant for squares and exact computations through 100,001 points per side. Its [analytic supplement](https://github.com/retortpasta/oeis-a189814/blob/main/paper/criterion.pdf) relates a discrete error estimate to the Riemann hypothesis. It does not establish RH.
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed research notes
 

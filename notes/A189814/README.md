@@ -4,6 +4,8 @@ Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
 [Standalone edition](https://github.com/retortpasta/oeis-a189814) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
+This is the original short version. The [expanded paper](https://github.com/retortpasta/oeis-a189814/blob/main/paper/main.pdf) includes a uniform expansion, square constants and a discussion of earlier square formulas. A separate [supplement](https://github.com/retortpasta/oeis-a189814/blob/main/paper/criterion.pdf) studies the error for a family of integer rectangles. [日本語の解説](https://github.com/retortpasta/oeis-a189814/blob/main/README.ja.md)
+
 Let $T(n,k)$ count unordered nondegenerate right triangles among points of $\{0,\ldots,n\}\times\{0,\ldots,k\}$, with $n,k\ge1$. R. H. Hardin's [OEIS A189814](https://oeis.org/A189814) lists empirical quadratics for the first fourteen columns. A [2013 discussion of the rectangular lattice problem](https://math.stackexchange.com/questions/131880/the-amount-of-right-triangles-on-a-finite-square-rectangular-lattice) asks for the threshold and all three coefficients. Our grid has $n+1$ points across and $k+1$ points vertically.
 
 **Theorem.** For every $k$ there is a quadratic $P_k$ with leading coefficient $k(k+1)$ such that $T(n,k)=P_k(n)$ exactly for $n\ge k^2$. When $k\ge2$ the last discrepancy is

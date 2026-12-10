@@ -2,9 +2,11 @@
 
 [日本語で結果を読む](README.ja.md) · [English overview](README.md) · [掲載範囲・先行研究](SOURCES.md)
 
-各番号を開くと、その問題だけで独立して読める原稿と検証コードがあります。全40件、単独版PDFは合計100ページです。[A073348の増補版](https://github.com/retortpasta/oeis-a073348/blob/main/README.ja.md)は平均の補正項、上限近くの値の個数、モーメントの極限、10億項の再計算を含みます。
+各番号を開くと、その問題だけで独立して読める原稿と検証コードがあります。全40件、単独版PDFは合計115ページです。[A073348の増補版](https://github.com/retortpasta/oeis-a073348/blob/main/README.ja.md)は平均の補正項、上限近くの値の個数、モーメントの極限、10億項の再計算を含みます。
 
-Each repository is self-contained. The links in the last column identify the verification run for each initial edition. The two collected volumes preserve the original short version of Note 11. The standalone edition of Note 11 contains the extended argument. The manuscripts are AI-assisted and unrefereed.
+**[第18章の増補版](https://github.com/retortpasta/oeis-a189814/blob/main/README.ja.md)** では、縦横ともに格子点が増える場合に直角三角形の個数がどう変わるかを調べた。正方形の第2項を閉形式で求め、各辺100,001点まで計算した。[補遺](https://github.com/retortpasta/oeis-a189814/blob/main/paper/criterion.pdf)は特定の長方形での個数の誤差評価とリーマン予想の同値性を論じる。リーマン予想自体の証明は含まない。
+
+Each repository is self-contained. The links in the last column identify the verification run for each linked edition. The two collected volumes preserve the original short versions of Notes 11 and 18. The PDF total includes the five-page supplement to Note 18. The manuscripts are AI-assisted and unrefereed.
 
 ## 第1巻 / Volume I
 
@@ -37,7 +39,7 @@ Each repository is self-contained. The links in the last column identify the ver
 |---:|---|---|---:|---|
 | 16 | [A187189](https://github.com/retortpasta/oeis-a187189) | 長方形盤でのルークの経路<br>Rook tours as polynomials in two board dimensions | [PDF · 2頁](https://github.com/retortpasta/oeis-a187189/blob/main/paper/main.pdf) | [CI](https://github.com/retortpasta/oeis-a187189/actions/runs/48578202134) |
 | 17 | [A188783](https://github.com/retortpasta/oeis-a188783) | ビショップの経路と盤の偶奇<br>The parity polynomials of bishop tours and the minimal recurrence for eight visits | [PDF · 2頁](https://github.com/retortpasta/oeis-a188783/blob/main/paper/main.pdf) | [CI](https://github.com/retortpasta/oeis-a188783/actions/runs/48578249216) |
-| 18 | [A189814](https://github.com/retortpasta/oeis-a189814) | 長方形格子上の直角三角形<br>The sharp quadratic threshold for right triangles on a rectangular grid | [PDF · 2頁](https://github.com/retortpasta/oeis-a189814/blob/main/paper/main.pdf) | [CI](https://github.com/retortpasta/oeis-a189814/actions/runs/48578241026) |
+| 18 | [A189814](https://github.com/retortpasta/oeis-a189814) | 格子上の直角三角形の個数と漸近式<br>Counting right triangles in rectangular grids | [本文 · 12頁](https://github.com/retortpasta/oeis-a189814/blob/main/paper/main.pdf) · [補遺 · 5頁](https://github.com/retortpasta/oeis-a189814/blob/main/paper/criterion.pdf) | [CI](https://github.com/retortpasta/oeis-a189814/actions/runs/48634229243) |
 | 19 | [A220868](https://github.com/retortpasta/oeis-a220868) | 4頂点の閉路をつなぐ24種類の完全マッチング問題<br>Perfect matchings for all 24 permutation seams of a four-cycle strip | [PDF · 2頁](https://github.com/retortpasta/oeis-a220868/blob/main/paper/main.pdf) | [CI](https://github.com/retortpasta/oeis-a220868/actions/runs/48578288124) |
 | 20 | [A397850](https://github.com/retortpasta/oeis-a397850) | 棒とZ型で敷き詰めるときの枚数<br>The complete tile-count spectrum for four-row tromino and Z-tetromino tilings | [PDF · 2頁](https://github.com/retortpasta/oeis-a397850/blob/main/paper/main.pdf) | [CI](https://github.com/retortpasta/oeis-a397850/actions/runs/48578279272) |
 
