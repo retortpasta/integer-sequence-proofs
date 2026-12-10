@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a194492) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
 
 ## Problem and result
 

@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a188783) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 On an $n\times n$ chessboard, count ordered lists of $q$ distinct squares such that each consecutive pair lies on a common diagonal. The initial square counts as a visit. Let $B_q(n)$ denote this number. [OEIS A188783](https://oeis.org/A188783) records an empirical rational generating function, an explicit parity formula and a recurrence of order 17 for $q=8$.
 

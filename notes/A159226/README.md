@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a159226) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
 
 Let $N_n$ count $n\times n$ arrays of nonnegative perfect squares such that every contiguous $2\times2$ block sums to 26. Entries are square values, with no choice of sign, and $n\ge2$. The following formulas prove the empirical evaluation proposed by Václav Kotěšovec for [OEIS A159226](https://oeis.org/A159226).
 

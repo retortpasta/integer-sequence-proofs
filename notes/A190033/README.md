@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a190033) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
 
 Let $T(n,k)$ count binary $(n+2)\times(k+2)$ arrays in which each pair of horizontally or vertically adjacent three-by-three windows commutes under ordinary matrix multiplication. Adjacent windows are shifted by one cell. Both indices start at one.
 

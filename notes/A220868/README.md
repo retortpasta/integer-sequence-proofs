@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a220868) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 Start with $n$ copies of the cycle $1,2,3,4,1$. Connect each vertex to the same label in the next copy. Join vertex $i$ of the last copy to $\pi(i)$ of the first for a permutation $\pi$ of four labels. Use a simple graph, so loops are omitted and repeated edges are merged. This convention matters for $n=1,2$.
 

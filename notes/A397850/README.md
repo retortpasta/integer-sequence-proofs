@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a397850) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 A [Math Stack Exchange post of 12 October 2026](https://math.stackexchange.com/questions/5151663/is-this-a-valid-proof-that-every-4-times-n-rectangle-with-n-ge-11-can-be-til) reports evidence against using exactly one or two Z-tetrominoes in the tilings counted by [OEIS A397850](https://oeis.org/A397850). Here we prove this assertion and classify every possible count. The post already gives a simple extension proof of tileability for all widths at least eleven. We use that extension principle only after resolving each count separately.
 

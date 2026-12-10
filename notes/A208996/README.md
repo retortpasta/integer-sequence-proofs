@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a208996) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
 
 R. H. Hardin's [OEIS A208996](https://oeis.org/A208996) counts cyclic words of length five on the integers from $-n$ to $n$. Their sum must vanish and consecutive letters must differ by at most $n$ in absolute value, including the last and first letters. Identify rotations only. The entry lists an empirical recurrence and Colin Barker's empirical generating function (7 July 2018).
 

@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a185466) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 For $n\ge1$, let $a_n$ count binary $(n+1)\times9$ arrays in which determinants of adjacent two-by-two windows differ. Windows are adjacent if displaced one cell horizontally or vertically. R. H. Hardin's [OEIS A185466](https://oeis.org/A185466) (28 January 2011) gives a 36-term empirical formula with only even lags.
 

@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a224665) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 Let $T(n,k)$ count $n$ by $n$ arrays with entries in $\{0,\ldots,k\}$ for which every consecutive two-by-two block is idempotent under ordinary multiplication. R. H. Hardin's [OEIS A224665](https://oeis.org/A224665) (14 April 2013) records empirical row formulas and a common column recurrence for $1\le k\le7$.
 

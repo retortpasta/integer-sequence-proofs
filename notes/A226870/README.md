@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a226870) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/main.pdf)
 
 **Problem.** For a binary $(n+1)\times(k+1)$ matrix whose rows and columns are each in lexicographically nondecreasing order, form the $n\times k$ array of determinants of consecutive two-by-two blocks. Let $T(n,k)$ count distinct output arrays. Different inputs can give the same output. Set $T(0,k)=1$.
 

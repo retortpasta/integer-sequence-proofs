@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a187189) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 R. H. Hardin's [OEIS A187189](https://oeis.org/A187189) lists empirical counts of tours with one through eight visited squares on a square board. A tour here is an ordered list of distinct squares. Consecutive squares share a row or column. The starting square counts as the first turn. Only landing squares are marked.
 

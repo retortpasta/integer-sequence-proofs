@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a189814) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 Let $T(n,k)$ count unordered nondegenerate right triangles among points of $\{0,\ldots,n\}\times\{0,\ldots,k\}$, with $n,k\ge1$. R. H. Hardin's [OEIS A189814](https://oeis.org/A189814) lists empirical quadratics for the first fourteen columns. A [2013 discussion of the rectangular lattice problem](https://math.stackexchange.com/questions/131880/the-amount-of-right-triangles-on-a-finite-square-rectangular-lattice) asks for the threshold and all three coefficients. Our grid has $n+1$ points across and $k+1$ points vertically.
 

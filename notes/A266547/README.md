@@ -2,7 +2,7 @@
 
 Prepared for Yusuke Saito with OpenAI Codex · 10 December 2026 · Unrefereed
 
-[Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
+[Standalone edition](https://github.com/retortpasta/oeis-a266547) · [Collection](../../README.md) · [Verification program](verify.py) · [PDF](../../paper/volume-2.pdf)
 
 Let $T(n,k)$ count binary $n$ by $k$ arrays with both rows and columns lexicographically nondecreasing, while the row sums and column sums are nonincreasing. R. H. Hardin's [OEIS A266547](https://oeis.org/A266547), dated 31 December 2015, gives empirical recurrences for the first four widths, including order 17 for width four.
 
