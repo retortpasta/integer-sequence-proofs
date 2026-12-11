@@ -1,5 +1,7 @@
 # 40件の個別リポジトリ / Standalone repositories
 
+[Separate index for seven further investigations in discrete mathematics](SEVEN.md).
+
 [日本語で結果を読む](README.ja.md) · [English overview](README.md) · [掲載範囲・先行研究](SOURCES.md)
 
 各番号を開くと、その問題だけで独立して読める原稿と検証コードがあります。全40件、単独版PDFは合計115ページです。[A073348の増補版](https://github.com/retortpasta/oeis-a073348/blob/main/README.ja.md)は平均の補正項、上限近くの値の個数、モーメントの極限、10億項の再計算を含みます。
